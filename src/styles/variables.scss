@@ -1,0 +1,24 @@
+$navy-midnight: #001840;
+$navy-royal: #102a71;
+$gold-rich: #f5c400;
+$gold-soft: #ffdc5f;
+$ivory-cream: #fffdf0;
+$mobile-breakpoint: 768px;
+
+.apc-dossier {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-top: 3px solid $gold-rich;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+
+  @media (max-width: $mobile-breakpoint) {
+    padding: 1.25rem;
+  }
+}
+
+.apc-dossier-meta {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
