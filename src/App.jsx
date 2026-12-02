@@ -146,37 +146,14 @@ const PortfolioContent = () => {
             </span>
           </div>
 
-          <nav
-            className="flex flex-wrap items-center gap-2"
-            aria-label="Footer navigation"
+          <a
+            href="https://github.com/BluPizarra"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-semibold text-[#fffdf0] transition-colors hover:bg-[#102a71] hover:text-[#f5c400]"
           >
-            <Link
-              to="/"
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-semibold text-[#fffdf0] transition-colors hover:bg-[#102a71] hover:text-[#f5c400]"
-            >
-              Home
-            </Link>
-            <Link
-              to="/projects"
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-semibold text-[#fffdf0] transition-colors hover:bg-[#102a71] hover:text-[#f5c400]"
-            >
-              Projects
-            </Link>
-            <Link
-              to="/contact"
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-semibold text-[#fffdf0] transition-colors hover:bg-[#102a71] hover:text-[#f5c400]"
-            >
-              Contact
-            </Link>
-            <a
-              href="https://github.com/BluPizarra"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-semibold text-[#fffdf0] transition-colors hover:bg-[#102a71] hover:text-[#f5c400]"
-            >
-              GitHub (@BluPizarra)
-            </a>
-          </nav>
+            GitHub (@BluPizarra)
+          </a>
         </div>
 
         <div className="border-t border-[#102a71] bg-[#00112e] px-5 py-3 text-center text-xs text-[#ffdc5f]">
