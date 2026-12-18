@@ -1,10 +1,10 @@
 # PersonalProfile - MOBPROG
 
-[![Live Website](https://img.shields.io/badge/Live%20Website-Personal%20Profile-404258?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/PersonalProfile-MOBPROG/)
-[![React](https://img.shields.io/badge/React-19-474E68?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-8-50577A?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-6B728E?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Sass](https://img.shields.io/badge/Sass-1.108-404258?style=for-the-badge&logo=sass&logoColor=white)](https://sass-lang.com/)
+[![Live Website](https://img.shields.io/badge/Live%20Website-Personal%20Profile-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/PersonalProfile-MOBPROG/)
+[![React](https://img.shields.io/badge/React-19-141414?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-242424?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-333333?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Sass](https://img.shields.io/badge/Sass-1.108-000000?style=for-the-badge&logo=sass&logoColor=white)](https://sass-lang.com/)
 
 > **Personal academic and engineering portfolio for Bludylan Cyrus Pizarra (`@BluPizarra`), built with React 19, Vite, Tailwind CSS, and Sass.**
 
